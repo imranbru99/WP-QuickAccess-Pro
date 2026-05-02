@@ -81,7 +81,7 @@ WordPress auto login, WordPress direct admin access, WP login bypass tool, WordP
 ## 🤝  Contribution
 
 Contributions, suggestions, and improvements are welcome!
-Feel free to fork this repo and submit a pull request.
+Feel free to fork this repo and submit a pull request. made it for quick access
 
 ---
 
